@@ -1,0 +1,43 @@
+{
+  "name": "HZ-syplugin-keymap",
+  "author": "Hug-Zephyr",
+  "url": "https://github.com/Hug-Zephyr/HZ-syplugin-keymap",
+  "version": "1.2.0",
+  "minAppVersion": "2.9.4",
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "ios",
+    "android",
+    "harmony",
+    "docker"
+  ],
+  "frontends": [
+    "desktop",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile",
+    "desktop-window"
+  ],
+  "displayName": {
+    "default": "快捷键",
+    "zh-CN": "快捷键"
+  },
+  "description": {
+    "default": "快捷键插件：在设置页为命令配置对应的 JS 代码",
+    "zh-CN": "快捷键插件：在设置页为命令配置对应的 JS 代码"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": [
+    "keymap",
+    "hotkey",
+    "script",
+    "快捷键"
+  ]
+}
